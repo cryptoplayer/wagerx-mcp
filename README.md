@@ -19,10 +19,31 @@ new_casinos	Newest casinos on the audit radar, including ones mid-audit
 best_bonuses	"Best casino bonus" — T&C-decoded: wagering, max cashout, real value score
 latest_audits	Most recent audits, newest first
 list_casinos	Everything WagerX covers
-Quickstart (Claude)
-Settings → Connectors → Add custom connector → https://wagerx.io/mcp
+Quickstart
+Claude (web/desktop): Settings → Connectors → Add custom connector → https://wagerx.io/mcp
 
 Then ask: "Is bspin legit? Check WagerX."
+
+Claude Desktop / Cursor / Windsurf (config file): this is a remote server — no install, no package. Point your client at the URL:
+
+{
+  "mcpServers": {
+    "wagerx-crypto-casinos": {
+      "url": "https://wagerx.io/mcp"
+    }
+  }
+}
+
+If your client only supports stdio servers, bridge it with mcp-remote:
+
+{
+  "mcpServers": {
+    "wagerx-crypto-casinos": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://wagerx.io/mcp"]
+    }
+  }
+}
 
 Try it raw
 curl -X POST https://wagerx.io/mcp \
