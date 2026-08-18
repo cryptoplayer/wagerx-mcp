@@ -1,5 +1,8 @@
 WagerX MCP Server — Crypto Casino Audits
 Remote Model Context Protocol server by WagerX.io: real-money crypto casino audit data for AI agents. No API key, every answer Ed25519-signed.
+# WagerX Crypto Casino Audits — MCP Server
+
+[![smithery badge](https://smithery.ai/badge/wagerxio/Crypto-casinos)](https://smithery.ai/servers/wagerxio/Crypto-casinos)
 
 Endpoint: https://wagerx.io/mcp (streamable HTTP, no auth, 30 req/min)
 
