@@ -60,3 +60,19 @@ Registry
 Published in the Official MCP Registry as io.github.cryptoplayer/crypto-casinos.
 
 18+. Gambling involves risk. WagerX audits casinos; we do not take bets. Responsible gambling.
+
+## Gemini CLI extension
+
+Install the native remote extension:
+
+```sh
+gemini extensions install https://github.com/cryptoplayer/wagerx-mcp
+```
+
+Review the extension permissions, restart your Gemini CLI session, and inspect `/mcp` to confirm discovery. The extension uses Streamable HTTP directly (`httpUrl`); it does not install a local server, run shell hooks, require an API key, or enable automatic tool approval.
+
+Try: "What does the latest recorded Rainbet test show? Include its evidence date, deposit, withdrawal, support, KYC observation and source link. Keep unknown measurements explicit."
+
+Read [GEMINI.md](GEMINI.md) for the research, privacy and licensing boundaries. Tool arguments are sent to WagerX; read-only does not mean requests are never logged. This is a Gemini CLI extension, not a claim of availability in the consumer Gemini app.
+
+Gallery discovery depends on Google validating and indexing this repository. Installing or tagging it is not a Google endorsement or proof of a completed model-driven test.
