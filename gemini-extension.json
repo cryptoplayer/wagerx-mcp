@@ -1,0 +1,12 @@
+{
+  "name": "wagerx-mcp",
+  "version": "1.0.0",
+  "description": "Read-only crypto-casino audit evidence, regulatory research and MCP/A2A directory lookups from WagerX.",
+  "mcpServers": {
+    "wagerx": {
+      "httpUrl": "https://wagerx.io/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
