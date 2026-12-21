@@ -77,4 +77,4 @@ Read [GEMINI.md](GEMINI.md) for the research, privacy and licensing boundaries. 
 
 Gallery discovery depends on Google validating and indexing this repository. Installing or tagging it is not a Google endorsement or proof of a completed model-driven test.
 
-<!-- clauderules-verify:EeGkF1t5pS9ESXCCpdWPzkSx -->
+<!-- clauderules-verify:M12fCiaTPlbNcFNfKVsZUESG -->
