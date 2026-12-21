@@ -2,7 +2,6 @@
 
 A hosted, read-only Model Context Protocol (MCP) service for AI assistants and developers. Retrieve recorded crypto-casino audit evidence, source-linked regulatory research, MCP/A2A directory information and editorial racing data.
 
-[![Smithery listing](https://smithery.ai/badge/wagerxio/Crypto-casinos)](https://smithery.ai/servers/wagerxio/Crypto-casinos)
 
 - **MCP endpoint:** https://wagerx.io/mcp
 - **Transport:** Streamable HTTP; public read-only access requires no API key.
